@@ -1,14 +1,20 @@
-Excited to share my first Power BI dashboard!
+🚀 Excited to Share My First Power BI Dashboard
 
-During my internship at Orange Egypt, I had the chance to step outside my core data science field and explore data visualization & business intelligence. I built this interactive Company Transactions Dashboard to track revenue, transactions, and digital share across cities.
+During my internship at Orange Egypt, I explored the world of data visualization & business intelligence beyond my core data science field.
 
-This was not just about creating visuals — it was about transforming raw data into insights that decision-makers can actually act on.
+I built an interactive Company Transactions Dashboard to track:
 
-I’m grateful to Orange Egypt for giving me the opportunity to apply and expand my skills, and a special thanks to Kareem Seliman for his guidance throughout this experience.
+📊 Revenue
+
+💳 Transactions
+
+🌐 Digital Share across cities
+
+This project was not just about visuals — it was about transforming raw data into actionable insights for decision-makers.
+
+Grateful to Orange Egypt for the opportunity, and special thanks to Kareem Seliman for his guidance.
 
 🔸 New skill unlocked: Power BI
 🔸 Core skill strengthened: Turning data into value
 
-Looking forward to bringing together data science + business intelligence in future projects!
-
-#PowerBI #DataScience #OrangeEgypt #BusinessIntelligence #InternshipExperience
+Looking forward to combining data science + business intelligence in future projects!
